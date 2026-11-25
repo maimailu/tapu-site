@@ -362,6 +362,7 @@ ul {
 
 .bar b {
   font-weight: 500;
+  color: #C32B05;
 }
 
 .bar span+span::before,
@@ -2228,7 +2229,8 @@ html.modal-open {
   margin: 0;
   padding: 16px 16px;
   color: #fff;
-  font-size: clamp(22px, 1.9vw, 28px); /* 標題字大小：電腦約 22～28px，手機 20px（見下方手機版） */
+  font-size: clamp(22px, 1.9vw, 28px);
+  /* 標題字大小：電腦約 22～28px，手機 20px（見下方手機版） */
   font-weight: 700;
   letter-spacing: .4em;
   text-align: center;
